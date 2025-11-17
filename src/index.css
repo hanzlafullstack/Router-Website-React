@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+/* Navigation Box */
+html, body{
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  background-color: #8061f0;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+.Navigation-Box{
+  display: flex;
+  height: 60px;
+  justify-content: space-between;
+  padding: 0 40px;
+  align-items: center;
+  width: 100%;
+  background-color: #897cff;
+  color: white;
+}
+.Home-Wrapper , .About-Wrapper{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  animation: PopUpFade 0.5s ease-in-out alternate;
+}
+.NavLink{
+  text-decoration: none;
+  color: white;
+  padding: 0 8px;
+  border-radius: 4px;
+}
+.Home-Component , .About-Component{
+  padding: 0 30px;
+  animation: PopUpFade 0.5s ease-in-out alternate;
+}
+.Home-Heading , .About-Heading , .Contact-Heading{
+  font-weight: 500;
+  text-align: center;
+  margin: 30px 0;
+  text-decoration: underline;
+  
+}
+.Demo-Info-Box{
+  background-color: #4d3cff;
+  border-radius: 8px;
+  padding: 30px;
+  flex: 1 1 500px;
+}
+.Demo-Info-Box > h3{
+  margin: 10px 0;
+}
+
+
+
+/* Contact */
+
+.Contact-Wrapper{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  gap: 48px;
+}
+.Direct-Contact-Methods-Box{
+  display: flex;
+  width: 70vw;
+  height: auto;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.Office-Box , .Phone-Box , .Fax-Box , .Email-Box{
+  border: 1px solid rgba(255, 255, 255, 0.607);
+  border-radius: 8px;
+  background-color: #4255ff;
+  flex: 1 1 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 0 30px;
+  height: 350px;
+}
+.contact-icons{
+  font-size: 5rem;
+  margin: 30px 0;
+}
+.Contact-Component-Layout{
+  animation: PopUpFade 0.5s ease-in-out alternate;
+}
+
+/* Contact Us form */
+
+.Contact-Us-Form-Box{
+  border: 1px solid rgba(255, 255, 255, 0.668);
+  background-color: #4955fb;
+  padding: 20px 40px;
+  border-radius: 8px;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  width: 70vw;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+.Contact-Us-Form-Box h1{
+  font-size: 3.2rem;
+  text-align: center;
+  margin: 40px 0;
+}
+.Name-input , .Email-input{
+  height: 40px;
+  width: 70%;
+  margin: 5px 0;
+  border-radius: 4px;
+  padding: 0 10px;
+  font-family: "poppins" , "sans serif";
+}
+.Message-input{
+  border-radius: 4px;
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  resize: none;
+}
+.Form-Box{
+  width: 50%;
+}
+.text-area-Label{
+  padding: 5px 0;
+}
+.MdContacts-Box{
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Md-contact-icon{
+  font-size: 12rem;
+}
+.Button-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  padding: 30px 0;
+}
+.Button-box > button{
+  padding: 16px 48px;
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  font-family: "poppins" , sans-serif;
+  border: none;
+  border-radius: 4px;
+}
+.contact-description{
+  text-align: center;
+  margin-bottom: 20px ;
+}
+a{
+  color: white;
+}
+
+
+/* Careers */
+
+.Career-Box {
+  background-color: #3c35f3;
+  margin: 10px 50px;
+  padding: 20px;
+  border-radius: 8px;
+  animation: PopUpFade 0.5s ease-in-out alternate;
+}
+.Career-Details-Wrapper{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  animation: PopUpFade 0.5s ease-in-out alternate;
+}
+.Career-Details-Wrapper h1{
+  font-size: 3rem;
+}
+
+.Career-Details-Box{
+  background-color: #3c35f3;
+  flex: 1 1 600px;
+  margin: 10px 50px;
+  padding: 20px;
+  border-radius: 8px;
+  width: 50%;
+  padding: 40px;
+}
+.Career-Details-Wrapper h2 , h3 {
+  font-size: 2rem;
+  padding: 10px 0;
+}
+.Career-Details-Box p {
+  font-size: 1.4rem;
+}
+.Careers-Layout-Heading-Description{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.NavLinks-Career-Layout{
+  text-align: center;
+}
+.Error-Element-Box{
+  text-align: center;
+  margin: 100px;
+  animation: PopUpFade 0.5s ease-in-out alternate;
+}
+.Home-Button{
+  padding: 8px 32px;
+  font-size: 1rem;
+  font-family: "poppins" , sans-serif;
+  border-radius: 4px;
+  color: white;
+  background-color: black;
+}
+.Career-Layout-Wrapper{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 0;
+  animation: PopUpFade 0.5s ease-in-out alternate;
+}
+@media (max-width : 1115px) {
+  .Form-Box{
+  width: 100%;
+}
+  .Name-input , .Email-input{
+  width: 100%;
+  }
+  .Direct-Contact-Methods-Box{
+     width: 90vw;
+  }
+  .Contact-Us-Form-Box{
+    width: 90vw;
+  }
+}
+
+
+
+@keyframes PopUpFade {
+  from{
+    opacity: 0;
+    transform: translateY(50px) scale(0.95);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+}
+
+
+.crumbs-Box{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.Heading-Box{
+  display: flex;
+  gap: 20px;
+}
+.crumb::after{
+  content: ">";
+  margin-left: 10px;
+}
+.crumb:last-child::after {
+    content: "";
+}

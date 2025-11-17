@@ -1,0 +1,124 @@
+{
+  "careers": [
+    {
+      "id": 1,
+      "title": "Frontend Developer",
+      "slug": "frontend-developer",
+      "location": "Karachi, Pakistan",
+      "salary": "85,000 - 120,000 PKR",
+      "description": "Responsible for building user interfaces using modern JavaScript frameworks like React. You will collaborate with designers to create responsive, accessible, and high-performance applications. The role includes optimizing UI performance, maintaining clean code, and participating in code reviews."
+    },
+    {
+      "id": 2,
+      "title": "Backend Developer",
+      "slug": "backend-developer",
+      "location": "Lahore, Pakistan",
+      "salary": "90,000 - 150,000 PKR",
+      "description": "Focus on server-side logic, database integration, and API development. You will work with technologies such as Node.js, Express, and MongoDB to ensure secure, scalable backend systems. Knowledge of authentication, caching, and REST APIs is required."
+    },
+    {
+      "id": 3,
+      "title": "Full-Stack Developer",
+      "slug": "full-stack-developer",
+      "location": "Islamabad, Pakistan",
+      "salary": "120,000 - 200,000 PKR",
+      "description": "A dual-role covering both frontend and backend responsibilities. You will design complete features, build APIs, integrate databases, and manage application deployment. Ideal for candidates who enjoy solving complex problems across all layers of development."
+    },
+    {
+      "id": 4,
+      "title": "UI/UX Designer",
+      "slug": "ui-ux-designer",
+      "location": "Karachi, Pakistan",
+      "salary": "70,000 - 110,000 PKR",
+      "description": "Create intuitive user experiences through wireframes, prototypes, and mockups. Work closely with developers to ensure designs are implemented accurately. Must understand user psychology, visual hierarchy, and usability principles."
+    },
+    {
+      "id": 5,
+      "title": "Mobile App Developer",
+      "slug": "mobile-app-developer",
+      "location": "Remote",
+      "salary": "100,000 - 180,000 PKR",
+      "description": "Develop Android and iOS applications using technologies such as React Native or Flutter. Responsibilities include writing clean code, integrating APIs, and maintaining app performance across multiple devices and screen sizes."
+    },
+    {
+      "id": 6,
+      "title": "DevOps Engineer",
+      "slug": "devops-engineer",
+      "location": "Islamabad, Pakistan",
+      "salary": "150,000 - 250,000 PKR",
+      "description": "Manage CI/CD pipelines, cloud infrastructure, and system monitoring tools. You will automate deployments, improve system reliability, and collaborate with developers to maintain high-availability environments."
+    },
+    {
+      "id": 7,
+      "title": "Data Analyst",
+      "slug": "data-analyst",
+      "location": "Lahore, Pakistan",
+      "salary": "90,000 - 170,000 PKR",
+      "description": "Analyze data, create dashboards, and provide insights that help business teams make informed decisions. Proficiency in SQL, Excel, and visualization tools like Power BI or Tableau is essential."
+    },
+    {
+      "id": 8,
+      "title": "Machine Learning Engineer",
+      "slug": "machine-learning-engineer",
+      "location": "Remote",
+      "salary": "180,000 - 300,000 PKR",
+      "description": "Design, train, and deploy machine learning models using Python, TensorFlow, and PyTorch. You will work on predictive analytics, recommendation engines, NLP, and automation projects."
+    },
+    {
+      "id": 9,
+      "title": "Project Manager",
+      "slug": "project-manager",
+      "location": "Karachi, Pakistan",
+      "salary": "130,000 - 200,000 PKR",
+      "description": "Coordinate teams, manage project timelines, and ensure deliverables are completed efficiently. Must have strong communication skills, leadership qualities, and experience with Agile or Scrum methodologies."
+    },
+    {
+      "id": 10,
+      "title": "QA Engineer",
+      "slug": "qa-engineer",
+      "location": "Lahore, Pakistan",
+      "salary": "75,000 - 130,000 PKR",
+      "description": "Responsible for writing test cases, identifying bugs, and ensuring software quality across multiple platforms. Experience with automated testing tools such as Selenium or Jest is a plus."
+    },
+    {
+      "id": 11,
+      "title": "Content Writer",
+      "slug": "content-writer",
+      "location": "Remote",
+      "salary": "50,000 - 95,000 PKR",
+      "description": "Write blogs, website copy, product descriptions, and marketing material. Must be skilled in research, storytelling, SEO-friendly writing, and maintaining a consistent brand voice."
+    },
+    {
+      "id": 12,
+      "title": "Graphic Designer",
+      "slug": "graphic-designer",
+      "location": "Karachi, Pakistan",
+      "salary": "60,000 - 110,000 PKR",
+      "description": "Design logos, banners, brochures, and visual assets for both print and digital platforms. Must be proficient in Adobe Illustrator, Photoshop, and have a strong understanding of color theory and branding."
+    },
+    {
+      "id": 13,
+      "title": "System Administrator",
+      "slug": "system-administrator",
+      "location": "Islamabad, Pakistan",
+      "salary": "100,000 - 160,000 PKR",
+      "description": "Maintain servers, troubleshoot network issues, monitor performance, and ensure system security. Experience with Linux administration, firewalls, and backup strategies is required."
+    },
+    {
+      "id": 14,
+      "title": "Digital Marketing Specialist",
+      "slug": "digital-marketing-specialist",
+      "location": "Lahore, Pakistan",
+      "salary": "80,000 - 150,000 PKR",
+      "description": "Plan and execute marketing campaigns, manage social media platforms, track analytics, and optimize content for better engagement and conversions. Knowledge of SEO and Google Ads is preferred."
+    },
+    {
+      "id": 15,
+      "title": "Customer Support Executive",
+      "slug": "customer-support-executive",
+      "location": "Karachi, Pakistan",
+      "salary": "45,000 - 80,000 PKR",
+      "description": "Assist customers through chat, email, or phone by solving their issues and providing helpful information. Strong communication skills and patience are essential for this role."
+    }
+  ]
+}
